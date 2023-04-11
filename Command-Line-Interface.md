@@ -22,3 +22,5 @@ Steam ROM Manager supports the following options/commands in its command line in
 * `add`. Runs all enabled parsers and saves apps to steam.
 * `remove`. Runs all enabled parsers and removes apps from steam.
 * `nuke`. Removes all of SRM changes to your steam library.
+
+Make sure Steam is fully exited before using add/remove/nuke. If Steam is running apps will be added/removed, but categories won't.
