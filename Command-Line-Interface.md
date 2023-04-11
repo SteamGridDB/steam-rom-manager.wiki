@@ -1,3 +1,5 @@
+## How to use the CLI
+
 Steam ROM Manager supports the following options/commands in its command line interface:
 
 * `--help`. Displays the command list and their usage information.
@@ -13,14 +15,20 @@ Steam ROM Manager supports the following options/commands in its command line in
 
   * `enable 16789897872682375 159322320831491591`
   * `enable --names "Brawl Mods" "Slippi (GC, Wii)"`
+  * `enable --all`
 
 * `disable`. Command to disable parsers, either by ids or by names:
 
   * `disable 16789897872682375 159322320831491591`
   * `disable --names "Brawl Mods" "Slippi (GC, Wii)"`
+  * `disable --all`
 
 * `add`. Runs all enabled parsers and saves apps to steam.
 * `remove`. Runs all enabled parsers and removes apps from steam.
 * `nuke`. Removes all of SRM changes to your steam library.
 
-Make sure Steam is fully exited before using `add`/`remove`/`nuke`. If Steam is running apps will be added/removed, but categories won't.
+## Notes and limitations
+
+* Make sure Steam is fully exited before using `add`/`remove`/`nuke`. If Steam is running apps will be added/removed, but categories won't.
+
+* The portable version of SRM for windows can't output text to the command line because of a limitation in [electron-builder](https://github.com/electron-userland/electron-builder/issues/3998). Commands will still run, but no text will be outputted by the CLI, making it much less useful.
